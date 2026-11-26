@@ -1,304 +1,300 @@
-<!doctype html>
-<html class="default no-js">
-<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>wa-sticker-formatter - v4.2.0</title>
-	<meta name="description" content="Documentation for wa-sticker-formatter - v4.2.0">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="assets/css/main.css">
-	<script async src="assets/js/search.js" id="search-script"></script>
-</head>
-<body>
-<header>
-	<div class="tsd-page-toolbar">
-		<div class="container">
-			<div class="table-wrap">
-				<div class="table-cell" id="tsd-search" data-index="assets/js/search.json" data-base=".">
-					<div class="field">
-						<label for="tsd-search-field" class="tsd-widget search no-caption">Search</label>
-						<input id="tsd-search-field" type="text" />
-					</div>
-					<ul class="results">
-						<li class="state loading">Preparing search index...</li>
-						<li class="state failure">The search index is not available</li>
-					</ul>
-					<a href="index.html" class="title">wa-sticker-formatter - v4.2.0</a>
-				</div>
-				<div class="table-cell" id="tsd-widgets">
-					<div id="tsd-filter">
-						<a href="#" class="tsd-widget options no-caption" data-toggle="options">Options</a>
-						<div class="tsd-filter-group">
-							<div class="tsd-select" id="tsd-filter-visibility">
-								<span class="tsd-select-label">All</span>
-								<ul class="tsd-select-list">
-									<li data-value="public">Public</li>
-									<li data-value="protected">Public/Protected</li>
-									<li data-value="private" class="selected">All</li>
-								</ul>
-							</div>
-							<input type="checkbox" id="tsd-filter-inherited" checked />
-							<label class="tsd-widget" for="tsd-filter-inherited">Inherited</label>
-						</div>
-					</div>
-					<a href="#" class="tsd-widget menu no-caption" data-toggle="menu">Menu</a>
-				</div>
-			</div>
-		</div>
-	</div>
-	<div class="tsd-page-title">
-		<div class="container">
-			<h1>wa-sticker-formatter - v4.2.0</h1>
-		</div>
-	</div>
-</header>
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>wa-sticker-formatter - v5.1.0</title><meta name="description" content="Documentation for wa-sticker-formatter"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script><script async src="assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="index.html" class="title">wa-sticker-formatter - v5.1.0</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header>
 <div class="container container-main">
-	<div class="row">
-		<div class="col-8 col-content">
-			<div class="tsd-panel tsd-typography">
-				<div align=center>
-					<img src="https://img.icons8.com/color/96/000000/whatsapp--v5.png" alt="wsf"/>
-					<a href="#wa-sticker-formatter" id="wa-sticker-formatter" style="color: inherit; text-decoration: none;">
-						<h1>Wa-Sticker-Formatter</h1>
-					</a>
-					<p>Wa-Sticker-Formatter is a simple tool which allows you to create and format WhatsApp Stickers.</p>
-					<p><a href="https://github.com/AlenSaito1/wa-sticker-formatter/blob/master/LICENSE"><img src="https://img.shields.io/npm/l/wa-sticker-formatter?style=flat-square&label=License" alt="NPM"></a> <a href="https://www.codefactor.io/repository/github/alensaito1/wa-sticker-formatter"><img src="https://img.shields.io/codefactor/grade/github/alensaito1/wa-sticker-formatter?style=flat-square&label=Code%20Quality" alt="CodeFactor"></a> <a href="https://npmjs.com/package/wa-sticker-formatter"><img src="https://img.shields.io/npm/dw/wa-sticker-formatter?style=flat-square&label=Downloads" alt="NPM"></a></p>
-				</div>
-				<a href="#installation" id="installation" style="color: inherit; text-decoration: none;">
-					<h1>Installation</h1>
-				</a>
-				<pre><code class="language-cmd">&gt; npm i wa-sticker-formatter
-</code></pre>
-				<a href="#usage" id="usage" style="color: inherit; text-decoration: none;">
-					<h1>Usage</h1>
-				</a>
-				<p>Wa-Sticker-Formatter provides two ways to create stickers.
-				The paramers are the same for both.</p>
-				<ol>
-					<li><p>First is the Buffer, SVG String, URL, SVG String or File path of static image, GIF or Video. The second is the options. GIFs and Videos will output an animated WebP file.</p>
-					</li>
-					<li><p>2nd Paramter, an object, Sticker Options accepts the following fields</p>
-					</li>
-				</ol>
-				<p><code>pack</code> - The pack name.<br>
-					<code>author</code> - The author name.<br>
-					<code>type</code> - Value from StickeTypes enum (exported). Can be &#39;crop&#39; or &#39;full&#39; or undefined (default).<br>
-					<code>categories</code> - The sticker category. Can be an array of Emojis or undefined (default).<br>
-					<code>quality</code> - The quality of the output file. Can be an integer from 0 to 100. Defaults to 100.
-					<code>id</code> - The sticker id. If this property is not defined, it will be generated.<br>
-				<code>background</code> - Background color in hexadecimal format or an RGBA Object. Defaults to undefined (transparent).<br></p>
-				<a href="#import" id="import" style="color: inherit; text-decoration: none;">
-					<h2>Import</h2>
-				</a>
-				<p>Before using the library, you need to import it.</p>
-				<pre><code class="language-TS"><span style="color: #AF00DB">import</span><span style="color: #000000"> { </span><span style="color: #001080">Sticker</span><span style="color: #000000">, </span><span style="color: #001080">createSticker</span><span style="color: #000000">, </span><span style="color: #001080">StickerTypes</span><span style="color: #000000"> } </span><span style="color: #AF00DB">from</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;wa-sticker-formatter&#039;</span><span style="color: #000000"> </span><span style="color: #008000">// ES6</span>
-<span style="color: #008000">// const { Sticker, createSticker, StickerTypes } = require(&#039;wa-sticker-formatter&#039;) // CommonJS</span>
-</code></pre>
-				<a href="#using-the-sticker-constructor-recommended" id="using-the-sticker-constructor-recommended" style="color: inherit; text-decoration: none;">
-					<h2>Using The <code>Sticker</code> constructor (Recommended)</h2>
-				</a>
-				<pre><code class="language-TS"><span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">sticker</span><span style="color: #000000"> = </span><span style="color: #0000FF">new</span><span style="color: #000000"> </span><span style="color: #795E26">Sticker</span><span style="color: #000000">(</span><span style="color: #001080">image</span><span style="color: #000000">, {</span>
-<span style="color: #000000">    </span><span style="color: #001080">pack:</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;My Pack&#039;</span><span style="color: #000000">, </span><span style="color: #008000">// The pack name</span>
-<span style="color: #000000">    </span><span style="color: #001080">author:</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;Me&#039;</span><span style="color: #000000">, </span><span style="color: #008000">// The author name</span>
-<span style="color: #000000">    </span><span style="color: #001080">type:</span><span style="color: #000000"> </span><span style="color: #001080">StickerTypes</span><span style="color: #000000">.</span><span style="color: #0070C1">FULL</span><span style="color: #000000">, </span><span style="color: #008000">// The sticker type</span>
-<span style="color: #000000">    </span><span style="color: #001080">categories:</span><span style="color: #000000"> [</span><span style="color: #A31515">&#039;🤩&#039;</span><span style="color: #000000">, </span><span style="color: #A31515">&#039;🎉&#039;</span><span style="color: #000000">], </span><span style="color: #008000">// The sticker category</span>
-<span style="color: #000000">    </span><span style="color: #001080">id:</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;12345&#039;</span><span style="color: #000000">, </span><span style="color: #008000">// The sticker id</span>
-<span style="color: #000000">    </span><span style="color: #001080">quality:</span><span style="color: #000000"> </span><span style="color: #098658">50</span><span style="color: #000000">, </span><span style="color: #008000">// The quality of the output file</span>
-<span style="color: #000000">    </span><span style="color: #001080">background:</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;#000000&#039;</span><span style="color: #000000"> </span><span style="color: #008000">// The sticker background color (only for full stickers)</span>
-<span style="color: #000000">})</span>
-
-<span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">buffer</span><span style="color: #000000"> = </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #001080">sticker</span><span style="color: #000000">.</span><span style="color: #795E26">toBuffer</span><span style="color: #000000">() </span><span style="color: #008000">// convert to buffer</span>
-<span style="color: #008000">// or save to file</span>
-<span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #001080">sticker</span><span style="color: #000000">.</span><span style="color: #795E26">toFile</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;sticker.webp&#039;</span><span style="color: #000000">)</span>
-
-<span style="color: #008000">// or get Baileys-MD Compatible Object</span>
-<span style="color: #001080">conn</span><span style="color: #000000">.</span><span style="color: #795E26">sendMessage</span><span style="color: #000000">(</span><span style="color: #001080">jid</span><span style="color: #000000">, </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #001080">sticker</span><span style="color: #000000">.</span><span style="color: #795E26">toMessage</span><span style="color: #000000">())</span>
-
-</code></pre>
-				<p>You can also chain methods like this:</p>
-				<pre><code class="language-TS"><span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">buffer</span><span style="color: #000000"> = </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #0000FF">new</span><span style="color: #000000"> </span><span style="color: #795E26">Sticker</span><span style="color: #000000">(</span><span style="color: #001080">image</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setPack</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;My Pack&#039;</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setAuthor</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;Me&#039;</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setType</span><span style="color: #000000">(</span><span style="color: #001080">StickerTypes</span><span style="color: #000000">.</span><span style="color: #0070C1">FULL</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setCategories</span><span style="color: #000000">([</span><span style="color: #A31515">&#039;🤩&#039;</span><span style="color: #000000">, </span><span style="color: #A31515">&#039;🎉&#039;</span><span style="color: #000000">])</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setId</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;12345&#039;</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setBackground</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;#000000&#039;</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">setQuality</span><span style="color: #000000">(</span><span style="color: #098658">50</span><span style="color: #000000">)</span>
-<span style="color: #000000">    .</span><span style="color: #795E26">toBuffer</span><span style="color: #000000">()</span>
-</code></pre>
-				<p>The <code>image</code> (first parameter) can be a Buffer, URL, SVG string, or File path.</p>
-				<a href="#svg-example" id="svg-example" style="color: inherit; text-decoration: none;">
-					<h3>SVG Example</h3>
-				</a>
-				<pre><code class="language-TS"><span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">sticker</span><span style="color: #000000"> = </span><span style="color: #0000FF">new</span><span style="color: #000000"> </span><span style="color: #795E26">Sticker</span><span style="color: #000000">(</span><span style="color: #A31515">`</span>
-<span style="color: #A31515">    &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;512&quot; height=&quot;512&quot; viewBox=&quot;0 0 512 512&quot;&gt;</span>
-<span style="color: #A31515">        &lt;path d=&quot;M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256 256-114.6 256-256S397.4 0 256 0zm0 464c-119.1 0-216-96.9-216-216S136.9 40 256 40s216 96.9 216 216-96.9 216-216 216z&quot; fill=&quot;#ff0000&quot; /&gt;</span>
-<span style="color: #A31515">    &lt;/svg&gt;</span>
-<span style="color: #A31515">`</span><span style="color: #000000">, { </span><span style="color: #001080">author:</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;W3&#039;</span><span style="color: #000000"> })</span>
-</code></pre>
-				<a href="#using-the-createsticker-function" id="using-the-createsticker-function" style="color: inherit; text-decoration: none;">
-					<h2>Using the <code>createSticker</code> function</h2>
-				</a>
-				<pre><code class="language-TS"><span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">buffer</span><span style="color: #000000"> = </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #795E26">createSticker</span><span style="color: #000000">(</span><span style="color: #001080">buffer</span><span style="color: #000000">, </span><span style="color: #001080">options</span><span style="color: #000000">) </span><span style="color: #008000">// same params as the constructor</span>
-<span style="color: #008000">// NOTE: `createSticker` returns a Promise of a Buffer</span>
-</code></pre>
-				<a href="#options" id="options" style="color: inherit; text-decoration: none;">
-					<h2>Options</h2>
-				</a>
-				<p>The following options are valid:</p>
-				<pre><code class="language-TS"><span style="color: #0000FF">interface</span><span style="color: #000000"> </span><span style="color: #267F99">IStickerConfig</span><span style="color: #000000"> {</span>
-<span style="color: #000000">    </span><span style="color: #008000">/** Sticker Pack title*/</span>
-<span style="color: #000000">    </span><span style="color: #001080">pack</span><span style="color: #000000">?: </span><span style="color: #267F99">string</span>
-<span style="color: #000000">    </span><span style="color: #008000">/** Sticker Pack Author*/</span>
-<span style="color: #000000">    </span><span style="color: #001080">author</span><span style="color: #000000">?: </span><span style="color: #267F99">string</span>
-<span style="color: #000000">    </span><span style="color: #008000">/** Sticker Pack ID*/</span>
-<span style="color: #000000">    </span><span style="color: #001080">id</span><span style="color: #000000">?: </span><span style="color: #267F99">string</span>
-<span style="color: #000000">    </span><span style="color: #008000">/** Sticker Category*/</span>
-<span style="color: #000000">    </span><span style="color: #001080">categories</span><span style="color: #000000">?: </span><span style="color: #267F99">Categories</span><span style="color: #000000">[]</span>
-<span style="color: #000000">    </span><span style="color: #008000">/** Background */</span>
-<span style="color: #000000">    </span><span style="color: #001080">background</span><span style="color: #000000">?: </span><span style="color: #267F99">Sharp</span><span style="color: #000000">.</span><span style="color: #267F99">Color</span>
-<span style="color: #000000">     </span><span style="color: #008000">/** Sticker Type */</span>
-<span style="color: #000000">    </span><span style="color: #001080">type</span><span style="color: #000000">?: </span><span style="color: #267F99">StickerTypes</span><span style="color: #000000"> | </span><span style="color: #267F99">string</span>
-<span style="color: #000000">    </span><span style="color: #008000">/* Output quality */</span>
-<span style="color: #000000">    </span><span style="color: #001080">quality</span><span style="color: #000000">?: </span><span style="color: #267F99">number</span>
-<span style="color: #000000">}</span>
-</code></pre>
-				<a href="#sticker-types" id="sticker-types" style="color: inherit; text-decoration: none;">
-					<h2>Sticker Types</h2>
-				</a>
-				<p>Sticker types are exported as an enum.</p>
-				<pre><code class="language-ts"><span style="color: #0000FF">enum</span><span style="color: #000000"> </span><span style="color: #267F99">StickerTypes</span><span style="color: #000000"> {</span>
-<span style="color: #000000">    </span><span style="color: #0070C1">DEFAULT</span><span style="color: #000000"> = </span><span style="color: #A31515">&#039;default&#039;</span><span style="color: #000000">,</span>
-<span style="color: #000000">    </span><span style="color: #0070C1">CROPPED</span><span style="color: #000000"> = </span><span style="color: #A31515">&#039;crop&#039;</span><span style="color: #000000">,</span>
-<span style="color: #000000">    </span><span style="color: #0070C1">FULL</span><span style="color: #000000"> = </span><span style="color: #A31515">&#039;full&#039;</span>
-<span style="color: #000000">}</span>
-
-</code></pre>
-				<a href="#background" id="background" style="color: inherit; text-decoration: none;">
-					<h2>Background</h2>
-				</a>
-				<p>Background can be a hex color string or a sharp color object.</p>
-				<pre><code class="language-JSON"><span style="color: #000000">{</span>
-<span style="color: #000000">    </span><span style="color: #0451A5">&quot;background&quot;</span><span style="color: #000000">: </span><span style="color: #A31515">&quot;#FFFFFF&quot;</span>
-<span style="color: #000000">}</span>
-</code></pre>
-				<p>or </p>
-				<pre><code class="language-JSON"><span style="color: #000000">{</span>
-<span style="color: #000000">    </span><span style="color: #0451A5">&quot;background&quot;</span><span style="color: #000000">: {</span>
-<span style="color: #000000">        </span><span style="color: #0451A5">&quot;r&quot;</span><span style="color: #000000">: </span><span style="color: #098658">255</span><span style="color: #000000">,</span>
-<span style="color: #000000">        </span><span style="color: #0451A5">&quot;g&quot;</span><span style="color: #000000">: </span><span style="color: #098658">255</span><span style="color: #000000">,</span>
-<span style="color: #000000">        </span><span style="color: #0451A5">&quot;b&quot;</span><span style="color: #000000">: </span><span style="color: #098658">255</span><span style="color: #000000">,</span>
-<span style="color: #000000">        </span><span style="color: #0451A5">&quot;alpha&quot;</span><span style="color: #000000">: </span><span style="color: #098658">1</span>
-<span style="color: #000000">    }</span>
-<span style="color: #000000">}</span>
-</code></pre>
-				<a href="#metadata" id="metadata" style="color: inherit; text-decoration: none;">
-					<h1>Metadata</h1>
-				</a>
-				<p>Here&#39;s some basic information about WhatsApp Sticker Metadata.</p>
-				<p>In WhatsApp, stickers have their own metadata embedded in the WebP file as They hold info like the author, the title or pack name and the category.</p>
-				<a href="#1-author-and-pack-title" id="1-author-and-pack-title" style="color: inherit; text-decoration: none;">
-					<h3>1. Author and Pack Title</h3>
-				</a>
-				<p><a href="https://ibb.co/MhyzMwJ"><img src="https://i.ibb.co/9vmxsKd/metadata.jpg" alt="metadata" border="0" width=256></a></p>
-				<p>The text on bold is the pack title and the rest is the author.
-				This is actually <a href="https://en.wikipedia.org/wiki/Exif">Exif</a> Metadata embedded in the WebP file.</p>
-				<a href="#2-sticker-category" id="2-sticker-category" style="color: inherit; text-decoration: none;">
-					<h3>2 Sticker Category</h3>
-				</a>
-				<p>This is an array of Emojis. <a href="https://github.com/WhatsApp/stickers/wiki/Tag-your-stickers-with-Emojis">Learn More</a></p>
-				<a href="#extracting-metadata" id="extracting-metadata" style="color: inherit; text-decoration: none;">
-					<h3>Extracting Metadata</h3>
-				</a>
-				<p>To extract the metadata from the WebP file, you can use the <code>extractMetadata()</code> function.</p>
-				<pre><code class="language-TS"><span style="color: #AF00DB">import</span><span style="color: #000000"> { </span><span style="color: #001080">extractMetadata</span><span style="color: #000000">, </span><span style="color: #001080">Sticker</span><span style="color: #000000"> } </span><span style="color: #AF00DB">from</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;wa-sticker-formatter&#039;</span>
-<span style="color: #AF00DB">import</span><span style="color: #000000"> { </span><span style="color: #001080">readFileSync</span><span style="color: #000000"> } </span><span style="color: #AF00DB">from</span><span style="color: #000000"> </span><span style="color: #A31515">&#039;fs&#039;</span>
-
-<span style="color: #0000FF">const</span><span style="color: #000000"> </span><span style="color: #0070C1">sticker</span><span style="color: #000000"> = </span><span style="color: #795E26">readFileSync</span><span style="color: #000000">(</span><span style="color: #A31515">&#039;sticker.webp&#039;</span><span style="color: #000000">)</span>
-<span style="color: #0000FF">let</span><span style="color: #000000"> </span><span style="color: #001080">metadata</span><span style="color: #000000"> = </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #795E26">extractMetadata</span><span style="color: #000000">(</span><span style="color: #001080">sticker</span><span style="color: #000000">) </span><span style="color: #008000">// { emojis: [], &#039;sticker-pack-id&#039;: &#039;&#039;, &#039;sticker-pack-name&#039;: &#039;&#039;, &#039;sticker-author-name&#039;: &#039;&#039; }</span>
-
-<span style="color: #008000">// or use the static method from the Sticker class</span>
-<span style="color: #001080">metadata</span><span style="color: #000000"> = </span><span style="color: #AF00DB">await</span><span style="color: #000000"> </span><span style="color: #001080">Sticker</span><span style="color: #000000">.</span><span style="color: #795E26">extractMetadata</span><span style="color: #000000">(</span><span style="color: #001080">sticker</span><span style="color: #000000">)</span>
-
-</code></pre>
-				<hr>
-				<p>Thanks for using Wa-Sticker-Formatter!</p>
-			</div>
-		</div>
-		<div class="col-4 col-menu menu-sticky-wrap menu-highlight">
-			<nav class="tsd-navigation primary">
-				<ul>
-					<li class=" ">
-						<a href="modules.html">Exports</a>
-					</li>
-				</ul>
-			</nav>
-			<nav class="tsd-navigation secondary menu-sticky">
-				<ul class="before-current">
-					<li class=" tsd-kind-enum">
-						<a href="enums/StickerTypes.html" class="tsd-kind-icon">Sticker<wbr>Types</a>
-					</li>
-					<li class=" tsd-kind-class">
-						<a href="classes/Exif.html" class="tsd-kind-icon">Exif</a>
-					</li>
-					<li class=" tsd-kind-class">
-						<a href="classes/Sticker.html" class="tsd-kind-icon">Sticker</a>
-					</li>
-					<li class=" tsd-kind-class">
-						<a href="classes/StickerMetadata.html" class="tsd-kind-icon">Sticker<wbr>Metadata</a>
-					</li>
-					<li class=" tsd-kind-class">
-						<a href="classes/default.html" class="tsd-kind-icon">default</a>
-					</li>
-					<li class=" tsd-kind-interface">
-						<a href="interfaces/IRawMetadata.html" class="tsd-kind-icon">IRaw<wbr>Metadata</a>
-					</li>
-					<li class=" tsd-kind-interface">
-						<a href="interfaces/IStickerConfig.html" class="tsd-kind-icon">ISticker<wbr>Config</a>
-					</li>
-					<li class=" tsd-kind-interface">
-						<a href="interfaces/IStickerOptions.html" class="tsd-kind-icon">ISticker<wbr>Options</a>
-					</li>
-					<li class=" tsd-kind-type-alias">
-						<a href="modules.html#Categories" class="tsd-kind-icon">Categories</a>
-					</li>
-					<li class=" tsd-kind-type-alias">
-						<a href="modules.html#Metadata" class="tsd-kind-icon">Metadata</a>
-					</li>
-					<li class=" tsd-kind-function">
-						<a href="modules.html#createSticker" class="tsd-kind-icon">create<wbr>Sticker</a>
-					</li>
-					<li class=" tsd-kind-function">
-						<a href="modules.html#extractMetadata" class="tsd-kind-icon">extract<wbr>Metadata</a>
-					</li>
-				</ul>
-			</nav>
-		</div>
-	</div>
+<div class="col-content">
+<div class="tsd-page-title">
+<h1>wa-sticker-formatter - v5.1.0</h1></div>
+<div class="tsd-panel tsd-typography"><div align="center">
+<img src="https://img.icons8.com/color/96/000000/whatsapp--v5.png" alt="" />
+<h1 id="wa-sticker-formatter" class="tsd-anchor-link">wa-sticker-formatter<a href="#wa-sticker-formatter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Make WhatsApp stickers from images, GIFs and videos, with the pack name, author and emojis WhatsApp shows when someone taps the sticker.</p>
+<p><a href="https://www.npmjs.com/package/wa-sticker-formatter"><img src="https://img.shields.io/npm/v/wa-sticker-formatter?style=flat-square" alt="npm"></a>
+<a href="https://www.npmjs.com/package/wa-sticker-formatter"><img src="https://img.shields.io/npm/dw/wa-sticker-formatter?style=flat-square&amp;label=downloads" alt="Downloads"></a>
+<a href="https://github.com/AlenVelocity/wa-sticker-formatter/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/AlenVelocity/wa-sticker-formatter/ci.yml?style=flat-square&amp;label=CI" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/npm/l/wa-sticker-formatter?style=flat-square" alt="License"></a></p>
 </div>
-<footer class="with-border-bottom">
-	<div class="container">
-		<h2>Legend</h2>
-		<div class="tsd-legend-group">
-			<ul class="tsd-legend">
-				<li class="tsd-kind-constructor tsd-parent-kind-class"><span class="tsd-kind-icon">Constructor</span></li>
-				<li class="tsd-kind-property tsd-parent-kind-class"><span class="tsd-kind-icon">Property</span></li>
-				<li class="tsd-kind-method tsd-parent-kind-class"><span class="tsd-kind-icon">Method</span></li>
-			</ul>
-			<ul class="tsd-legend">
-				<li class="tsd-kind-property tsd-parent-kind-class tsd-is-static"><span class="tsd-kind-icon">Static property</span></li>
-				<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><span class="tsd-kind-icon">Static method</span></li>
-			</ul>
-			<ul class="tsd-legend">
-				<li class="tsd-kind-property tsd-parent-kind-interface"><span class="tsd-kind-icon">Property</span></li>
-			</ul>
-		</div>
-	</div>
-</footer>
-<div class="container tsd-generator">
-	<p>Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p>
-</div>
-<div class="overlay"></div>
-<script src="assets/js/main.js"></script>
-</body>
-</html>
+<pre><code class="ts"><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">Sticker</span><span class="hl-1">, </span><span class="hl-2">StickerTypes</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;wa-sticker-formatter&#39;</span><br/><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sticker</span><span class="hl-1"> = </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-3">&#39;./cat.mp4&#39;</span><span class="hl-1">, { </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1">, </span><span class="hl-2">author:</span><span class="hl-1"> </span><span class="hl-3">&#39;Me&#39;</span><span class="hl-1">, </span><span class="hl-2">type:</span><span class="hl-1"> </span><span class="hl-2">StickerTypes</span><span class="hl-1">.</span><span class="hl-5">CROPPED</span><span class="hl-1"> })</span><br/><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">toFile</span><span class="hl-1">(</span><span class="hl-3">&#39;cat.webp&#39;</span><span class="hl-1">)</span>
+</code><button type="button">Copy</button></pre>
+
+<p>It takes PNG, JPEG, WebP, GIF, AVIF, TIFF and SVG images, and MP4, WebM, MOV and MKV videos. The output is a WebP sized for WhatsApp (512x512, or smaller with the aspect ratio kept) and kept under 1 MB, so WhatsApp plays animated stickers. It works with <a href="https://github.com/WhiskeySockets/Baileys">Baileys</a> and any other library that can send a WebP as a sticker.</p>
+<h2 id="install" class="tsd-anchor-link">Install<a href="#install" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<pre><code class="sh"><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">install</span><span class="hl-1"> </span><span class="hl-3">wa-sticker-formatter</span>
+</code><button type="button">Copy</button></pre>
+
+<ul>
+<li>Node.js 20.9 or newer.</li>
+<li>Image processing uses <a href="https://sharp.pixelplumbing.com">sharp</a>, which installs prebuilt binaries for Windows, macOS and Linux (x64 and ARM64, glibc and musl/Alpine). Android/Termux needs one extra step, see <a href="#troubleshooting">Troubleshooting</a>.</li>
+<li>Stickers from <strong>videos</strong> need <a href="https://ffmpeg.org/download.html">ffmpeg</a>. Images and GIFs don't. Either install ffmpeg on the system (<code>apt install ffmpeg</code>, <code>brew install ffmpeg</code>, <code>winget install ffmpeg</code>, <code>pkg install ffmpeg</code> on Termux) or add it to your project with <code>npm install ffmpeg-static</code>.</li>
+</ul>
+<h2 id="usage" class="tsd-anchor-link">Usage<a href="#usage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<h3 id="with-baileys" class="tsd-anchor-link">With Baileys<a href="#with-baileys" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p><code>toMessage()</code> returns <code>{ sticker, isAnimated, width, height }</code>, which <code>sendMessage</code> accepts as-is. This replies to any image, GIF or video captioned <code>!sticker</code>:</p>
+<pre><code class="ts"><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">downloadMediaMessage</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;baileys&#39;</span><br/><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">Sticker</span><span class="hl-1">, </span><span class="hl-2">StickerTypes</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;wa-sticker-formatter&#39;</span><br/><br/><span class="hl-2">sock</span><span class="hl-1">.</span><span class="hl-2">ev</span><span class="hl-1">.</span><span class="hl-6">on</span><span class="hl-1">(</span><span class="hl-3">&#39;messages.upsert&#39;</span><span class="hl-1">, </span><span class="hl-4">async</span><span class="hl-1"> ({ </span><span class="hl-2">messages</span><span class="hl-1"> }) </span><span class="hl-4">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-0">for</span><span class="hl-1"> (</span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">msg</span><span class="hl-1"> </span><span class="hl-4">of</span><span class="hl-1"> </span><span class="hl-2">messages</span><span class="hl-1">) {</span><br/><span class="hl-1">        </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">caption</span><span class="hl-1"> = </span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">message</span><span class="hl-1">?.</span><span class="hl-2">imageMessage</span><span class="hl-1">?.</span><span class="hl-2">caption</span><span class="hl-1"> ?? </span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">message</span><span class="hl-1">?.</span><span class="hl-2">videoMessage</span><span class="hl-1">?.</span><span class="hl-2">caption</span><br/><span class="hl-1">        </span><span class="hl-0">if</span><span class="hl-1"> (</span><span class="hl-2">caption</span><span class="hl-1">?.</span><span class="hl-6">trim</span><span class="hl-1">() !== </span><span class="hl-3">&#39;!sticker&#39;</span><span class="hl-1"> || !</span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">key</span><span class="hl-1">.</span><span class="hl-2">remoteJid</span><span class="hl-1">) </span><span class="hl-0">continue</span><br/><br/><span class="hl-1">        </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">media</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">downloadMediaMessage</span><span class="hl-1">(</span><span class="hl-2">msg</span><span class="hl-1">, </span><span class="hl-3">&#39;buffer&#39;</span><span class="hl-1">, {})</span><br/><span class="hl-1">        </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sticker</span><span class="hl-1"> = </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-2">media</span><span class="hl-1">, { </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Bot&#39;</span><span class="hl-1">, </span><span class="hl-2">author:</span><span class="hl-1"> </span><span class="hl-3">&#39;Me&#39;</span><span class="hl-1">, </span><span class="hl-2">type:</span><span class="hl-1"> </span><span class="hl-2">StickerTypes</span><span class="hl-1">.</span><span class="hl-5">FULL</span><span class="hl-1"> })</span><br/><span class="hl-1">        </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sock</span><span class="hl-1">.</span><span class="hl-6">sendMessage</span><span class="hl-1">(</span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">key</span><span class="hl-1">.</span><span class="hl-2">remoteJid</span><span class="hl-1">, </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">toMessage</span><span class="hl-1">(), { </span><span class="hl-2">quoted:</span><span class="hl-1"> </span><span class="hl-2">msg</span><span class="hl-1"> })</span><br/><span class="hl-1">    }</span><br/><span class="hl-1">})</span>
+</code><button type="button">Copy</button></pre>
+
+<p><code>isAnimated</code> matters: Baileys doesn't detect it, and without it some WhatsApp clients won't play the animation.</p>
+<h3 id="stickers-with-sound" class="tsd-anchor-link">Stickers with sound<a href="#stickers-with-sound" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>WhatsApp is rolling out stickers that play a sound when tapped. A sound sticker is an ordinary animated WebP plus an Ogg Opus audio file. The two are uploaded separately and sent together in a new <code>audioStickerMessage</code>. <code>toSoundSticker()</code> makes both files:</p>
+<pre><code class="ts"><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sound</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-3">&#39;./clip.mp4&#39;</span><span class="hl-1">, { </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1"> }).</span><span class="hl-6">toSoundSticker</span><span class="hl-1">() </span><span class="hl-7">// the video&#39;s own sound</span><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">meme</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-3">&#39;./dance.gif&#39;</span><span class="hl-1">).</span><span class="hl-6">toSoundSticker</span><span class="hl-1">(</span><span class="hl-3">&#39;./bruh.mp3&#39;</span><span class="hl-1">) </span><span class="hl-7">// any audio or video file</span><br/><span class="hl-7">// { sticker, isAnimated, width, height, audio, seconds, waveform }</span>
+</code><button type="button">Copy</button></pre>
+
+<p>The sticker has to be animated, so the input must be a video, GIF or animated WebP. The sound is cut to <code>maxDuration</code>, like the animation. Making the audio needs ffmpeg, even for GIFs.</p>
+<p>What we measured by sending sound stickers from Baileys to an Android phone in November 2026:</p>
+<ul>
+<li>Keep the sticker under 1 MB, as <code>maxSize</code> does by default. Stickers of 1.4 MB and more showed a download button and didn't play.</li>
+<li>Animations of 20 and 30 seconds played with their sound. To go past 10 seconds, raise <code>maxDuration</code>; the quality drops to fit 1 MB.</li>
+<li>A 4-second animation played a 2-minute sound to the end. To use a sound longer than the animation, pass a short video and set <code>maxDuration</code> to the length of the sound.</li>
+</ul>
+<p>WhatsApp's own sticker editor uses much shorter sounds, so other WhatsApp versions may be stricter.</p>
+<p>Baileys 7.0.0-rc14 doesn't know the new message fields yet and silently sends an empty message. <code>patchBaileysProto()</code> adds them. Call it once at startup; it does nothing for fields your Baileys version already has. <code>sendMessage</code> doesn't support sound stickers, so upload both files and relay the message yourself:</p>
+<pre><code class="ts"><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">generateWAMessageFromContent</span><span class="hl-1">, </span><span class="hl-2">prepareWAMessageMedia</span><span class="hl-1">, </span><span class="hl-2">proto</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;baileys&#39;</span><br/><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">patchBaileysProto</span><span class="hl-1">, </span><span class="hl-0">type</span><span class="hl-1"> </span><span class="hl-2">SoundSticker</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;wa-sticker-formatter&#39;</span><br/><br/><span class="hl-6">patchBaileysProto</span><span class="hl-1">(</span><span class="hl-2">proto</span><span class="hl-1">)</span><br/><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-6">sendSoundSticker</span><span class="hl-1"> = </span><span class="hl-4">async</span><span class="hl-1"> (</span><span class="hl-2">jid</span><span class="hl-1">: </span><span class="hl-8">string</span><span class="hl-1">, </span><span class="hl-2">sound</span><span class="hl-1">: </span><span class="hl-8">SoundSticker</span><span class="hl-1">) </span><span class="hl-4">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">upload</span><span class="hl-1"> = { </span><span class="hl-2">upload:</span><span class="hl-1"> </span><span class="hl-2">sock</span><span class="hl-1">.</span><span class="hl-2">waUploadToServer</span><span class="hl-1"> }</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> { </span><span class="hl-5">audioMessage</span><span class="hl-1"> } = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">prepareWAMessageMedia</span><span class="hl-1">(</span><br/><span class="hl-1">        { </span><span class="hl-2">audio:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">audio</span><span class="hl-1">, </span><span class="hl-2">mimetype:</span><span class="hl-1"> </span><span class="hl-3">&#39;audio/ogg; codecs=opus&#39;</span><span class="hl-1">, </span><span class="hl-2">ptt:</span><span class="hl-1"> </span><span class="hl-4">false</span><span class="hl-1">, </span><span class="hl-2">seconds:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">seconds</span><span class="hl-1"> },</span><br/><span class="hl-1">        </span><span class="hl-2">upload</span><br/><span class="hl-1">    )</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> { </span><span class="hl-5">stickerMessage</span><span class="hl-1"> } = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">prepareWAMessageMedia</span><span class="hl-1">(</span><br/><span class="hl-1">        { </span><span class="hl-2">sticker:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">sticker</span><span class="hl-1">, </span><span class="hl-2">isAnimated:</span><span class="hl-1"> </span><span class="hl-4">true</span><span class="hl-1">, </span><span class="hl-2">width:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">width</span><span class="hl-1">, </span><span class="hl-2">height:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">height</span><span class="hl-1"> },</span><br/><span class="hl-1">        </span><span class="hl-2">upload</span><br/><span class="hl-1">    )</span><br/><span class="hl-1">    </span><span class="hl-7">// Baileys&#39; types don&#39;t have the new fields yet, hence the cast</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">content</span><span class="hl-1"> = {</span><br/><span class="hl-1">        </span><span class="hl-2">audioStickerMessage:</span><span class="hl-1"> {</span><br/><span class="hl-1">            </span><span class="hl-2">message:</span><span class="hl-1"> { </span><span class="hl-2">stickerMessage:</span><span class="hl-1"> { ...</span><span class="hl-2">stickerMessage</span><span class="hl-1">, </span><span class="hl-2">audioMessage:</span><span class="hl-1"> { ...</span><span class="hl-2">audioMessage</span><span class="hl-1">, </span><span class="hl-2">waveform:</span><span class="hl-1"> </span><span class="hl-2">sound</span><span class="hl-1">.</span><span class="hl-2">waveform</span><span class="hl-1"> } } }</span><br/><span class="hl-1">        }</span><br/><span class="hl-1">    } </span><span class="hl-0">as</span><span class="hl-1"> </span><span class="hl-8">proto</span><span class="hl-1">.</span><span class="hl-8">IMessage</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">msg</span><span class="hl-1"> = </span><span class="hl-6">generateWAMessageFromContent</span><span class="hl-1">(</span><span class="hl-2">jid</span><span class="hl-1">, </span><span class="hl-2">content</span><span class="hl-1">, { </span><span class="hl-2">userJid:</span><span class="hl-1"> </span><span class="hl-2">sock</span><span class="hl-1">.</span><span class="hl-2">user</span><span class="hl-1">!.</span><span class="hl-2">id</span><span class="hl-1"> })</span><br/><span class="hl-1">    </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sock</span><span class="hl-1">.</span><span class="hl-6">relayMessage</span><span class="hl-1">(</span><span class="hl-2">jid</span><span class="hl-1">, </span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">message</span><span class="hl-1">!, { </span><span class="hl-2">messageId:</span><span class="hl-1"> </span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">key</span><span class="hl-1">.</span><span class="hl-2">id</span><span class="hl-1">! })</span><br/><span class="hl-1">}</span><br/><br/><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">sendSoundSticker</span><span class="hl-1">(</span><span class="hl-2">jid</span><span class="hl-1">, </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-2">video</span><span class="hl-1">).</span><span class="hl-6">toSoundSticker</span><span class="hl-1">())</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Don't pass a <code>SoundSticker</code> straight to <code>sendMessage</code>: it would go out without its sound.</p>
+<p>The patch also lets Baileys decode sound stickers you receive. <code>downloadMediaMessage()</code> throws on them, so download the two parts with <code>downloadContentFromMessage()</code>:</p>
+<pre><code class="ts"><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">stickerMessage</span><span class="hl-1"> = (</span><span class="hl-2">msg</span><span class="hl-1">.</span><span class="hl-2">message</span><span class="hl-1"> </span><span class="hl-0">as</span><span class="hl-1"> </span><span class="hl-8">any</span><span class="hl-1">)?.</span><span class="hl-2">audioStickerMessage</span><span class="hl-1">?.</span><span class="hl-2">message</span><span class="hl-1">?.</span><span class="hl-2">stickerMessage</span><br/><span class="hl-0">if</span><span class="hl-1"> (</span><span class="hl-2">stickerMessage</span><span class="hl-1">?.</span><span class="hl-2">audioMessage</span><span class="hl-1">) {</span><br/><span class="hl-1">    </span><span class="hl-7">// Both are streams, which Sticker also accepts as input</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">webp</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">downloadContentFromMessage</span><span class="hl-1">(</span><span class="hl-2">stickerMessage</span><span class="hl-1">, </span><span class="hl-3">&#39;sticker&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">    </span><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sound</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">downloadContentFromMessage</span><span class="hl-1">(</span><span class="hl-2">stickerMessage</span><span class="hl-1">.</span><span class="hl-2">audioMessage</span><span class="hl-1">, </span><span class="hl-3">&#39;audio&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">}</span>
+</code><button type="button">Copy</button></pre>
+
+<p>The message format comes from reverse engineering by the community. WhatsApp hasn't published it, and it may change while the feature is in beta.</p>
+<h3 id="input" class="tsd-anchor-link">Input<a href="#input" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>The first argument can be:</p>
+<ul>
+<li>a <code>Buffer</code>, <code>Uint8Array</code> or <code>ArrayBuffer</code></li>
+<li>a file path, or a <code>file://</code>, <code>http(s)://</code> or <code>data:</code> URL</li>
+<li>an SVG string (<code>'&lt;svg ...&gt;...&lt;/svg&gt;'</code>)</li>
+<li>a readable stream or async iterable, such as the stream from Baileys' <code>downloadContentFromMessage()</code></li>
+</ul>
+<p>URLs are downloaded with <code>fetch</code>. If users of your bot can send URLs, check them first: the library downloads whatever it is given.</p>
+<h3 id="options" class="tsd-anchor-link">Options<a href="#options" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="ts"><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sticker</span><span class="hl-1"> = </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-2">input</span><span class="hl-1">, {</span><br/><span class="hl-1">    </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1">, </span><span class="hl-7">// pack name, shown in bold</span><br/><span class="hl-1">    </span><span class="hl-2">author:</span><span class="hl-1"> </span><span class="hl-3">&#39;Me&#39;</span><span class="hl-1">, </span><span class="hl-7">// pack author</span><br/><span class="hl-1">    </span><span class="hl-2">type:</span><span class="hl-1"> </span><span class="hl-2">StickerTypes</span><span class="hl-1">.</span><span class="hl-5">FULL</span><span class="hl-1">, </span><span class="hl-7">// how the input is fitted, see below</span><br/><span class="hl-1">    </span><span class="hl-2">categories:</span><span class="hl-1"> [</span><span class="hl-3">&#39;🤩&#39;</span><span class="hl-1">, </span><span class="hl-3">&#39;🎉&#39;</span><span class="hl-1">], </span><span class="hl-7">// emojis that describe the sticker</span><br/><span class="hl-1">    </span><span class="hl-2">id:</span><span class="hl-1"> </span><span class="hl-3">&#39;12345&#39;</span><span class="hl-1">, </span><span class="hl-7">// pack ID, random if omitted</span><br/><span class="hl-1">    </span><span class="hl-2">quality:</span><span class="hl-1"> </span><span class="hl-9">80</span><span class="hl-1">, </span><span class="hl-7">// WebP quality, 1-100</span><br/><span class="hl-1">    </span><span class="hl-2">background:</span><span class="hl-1"> </span><span class="hl-3">&#39;#000000&#39;</span><span class="hl-1">, </span><span class="hl-7">// fill colour for type &#39;full&#39;</span><br/><span class="hl-1">    </span><span class="hl-2">maxSize:</span><span class="hl-1"> </span><span class="hl-9">1024</span><span class="hl-1"> * </span><span class="hl-9">1024</span><span class="hl-1">, </span><span class="hl-7">// largest allowed sticker in bytes</span><br/><span class="hl-1">    </span><span class="hl-2">fps:</span><span class="hl-1"> </span><span class="hl-9">15</span><span class="hl-1">, </span><span class="hl-7">// frame rate for videos</span><br/><span class="hl-1">    </span><span class="hl-2">maxDuration:</span><span class="hl-1"> </span><span class="hl-9">10</span><span class="hl-1"> </span><span class="hl-7">// seconds of animation to keep</span><br/><span class="hl-1">})</span>
+</code><button type="button">Copy</button></pre>
+
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pack</code></td>
+<td><code>''</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>author</code></td>
+<td><code>''</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>type</code></td>
+<td><code>'default'</code></td>
+<td>See <a href="#sticker-types">sticker types</a>. Unknown values fall back to <code>'default'</code>.</td>
+</tr>
+<tr>
+<td><code>categories</code></td>
+<td><code>[]</code></td>
+<td>Any emoji strings. <a href="https://github.com/WhatsApp/stickers/wiki/Tag-your-stickers-with-Emojis">WhatsApp's docs</a></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>random 64-character hex</td>
+<td></td>
+</tr>
+<tr>
+<td><code>quality</code></td>
+<td>100 (still), 80 (animated)</td>
+<td>The starting quality. It is lowered if the sticker is bigger than <code>maxSize</code>.</td>
+</tr>
+<tr>
+<td><code>background</code></td>
+<td>transparent</td>
+<td>A CSS colour (<code>'#fff'</code>, <code>'white'</code>, <code>'rgba(0,0,0,0.5)'</code>) or <code>{ r, g, b, alpha }</code>. Only used by <code>full</code>.</td>
+</tr>
+<tr>
+<td><code>maxSize</code></td>
+<td>1 MB</td>
+<td>Quality, then (for videos) frame rate, is reduced until the sticker fits. <code>0</code> turns this off.</td>
+</tr>
+<tr>
+<td><code>fps</code></td>
+<td>15</td>
+<td>Videos only. GIFs keep their own frame timing.</td>
+</tr>
+<tr>
+<td><code>maxDuration</code></td>
+<td>10</td>
+<td>Longer videos and GIFs are cut. 10 seconds is WhatsApp's limit.</td>
+</tr>
+<tr>
+<td><code>androidAppStoreLink</code></td>
+<td></td>
+<td>Google Play link of the app that made the sticker. Sticker-maker apps store this in their stickers.</td>
+</tr>
+<tr>
+<td><code>iosAppStoreLink</code></td>
+<td></td>
+<td>App Store link of the app that made the sticker.</td>
+</tr>
+</tbody>
+</table>
+<p>The same options can be set with chained setters:</p>
+<pre><code class="ts"><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">buffer</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Sticker</span><span class="hl-1">(</span><span class="hl-2">input</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setPack</span><span class="hl-1">(</span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setAuthor</span><span class="hl-1">(</span><span class="hl-3">&#39;Me&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setType</span><span class="hl-1">(</span><span class="hl-2">StickerTypes</span><span class="hl-1">.</span><span class="hl-5">CIRCLE</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setCategories</span><span class="hl-1">([</span><span class="hl-3">&#39;🤩&#39;</span><span class="hl-1">])</span><br/><span class="hl-1">    .</span><span class="hl-6">setId</span><span class="hl-1">(</span><span class="hl-3">&#39;12345&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setQuality</span><span class="hl-1">(</span><span class="hl-9">60</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">setBackground</span><span class="hl-1">(</span><span class="hl-3">&#39;#000000&#39;</span><span class="hl-1">)</span><br/><span class="hl-1">    .</span><span class="hl-6">build</span><span class="hl-1">()</span>
+</code><button type="button">Copy</button></pre>
+
+<h3 id="output" class="tsd-anchor-link">Output<a href="#output" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="ts"><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">buffer</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">build</span><span class="hl-1">() </span><span class="hl-7">// WebP Buffer (toBuffer() is an alias)</span><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">file</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">toFile</span><span class="hl-1">(</span><span class="hl-3">&#39;sticker.webp&#39;</span><span class="hl-1">) </span><span class="hl-7">// defaults to ./&lt;pack&gt;-&lt;author&gt;.webp</span><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">message</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">toMessage</span><span class="hl-1">() </span><span class="hl-7">// { sticker, isAnimated, width, height } for Baileys</span><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">sound</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-2">sticker</span><span class="hl-1">.</span><span class="hl-6">toSoundSticker</span><span class="hl-1">() </span><span class="hl-7">// the sticker plus an Ogg Opus sound, see Stickers with sound</span><br/><br/><span class="hl-7">// Or in one call, with the same arguments as the constructor</span><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">buffer2</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">createSticker</span><span class="hl-1">(</span><span class="hl-2">input</span><span class="hl-1">, { </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1"> })</span>
+</code><button type="button">Copy</button></pre>
+
+<h2 id="sticker-types" class="tsd-anchor-link">Sticker types<a href="#sticker-types" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Value</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>StickerTypes.DEFAULT</code></td>
+<td><code>'default'</code></td>
+<td>Aspect ratio kept. Scaled down to fit 512x512 if larger, never scaled up.</td>
+</tr>
+<tr>
+<td><code>StickerTypes.CROPPED</code></td>
+<td><code>'crop'</code></td>
+<td>Cropped from the centre to 512x512.</td>
+</tr>
+<tr>
+<td><code>StickerTypes.FULL</code></td>
+<td><code>'full'</code></td>
+<td>Whole image fitted inside 512x512, the rest filled with <code>background</code>.</td>
+</tr>
+<tr>
+<td><code>StickerTypes.CIRCLE</code></td>
+<td><code>'circle'</code></td>
+<td>Cropped to 512x512 and cut into a circle.</td>
+</tr>
+<tr>
+<td><code>StickerTypes.ROUNDED</code></td>
+<td><code>'rounded'</code></td>
+<td>Cropped to 512x512 with rounded corners.</td>
+</tr>
+</tbody>
+</table>
+<p>All types work for still images, GIFs and videos.</p>
+<h2 id="size-limits" class="tsd-anchor-link">Size limits<a href="#size-limits" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>WhatsApp's <a href="https://github.com/WhatsApp/stickers/blob/main/Android/README.md">sticker guidelines</a> ask for 512x512 stickers of at most 100 KB (still) or 500 KB (animated), with animations up to 10 seconds. Stickers sent from a bot can be bigger, but WhatsApp may not play animated stickers over about 1 MB, which is why <code>maxSize</code> defaults to 1 MB. For stickers that follow the guidelines exactly, use <code>{ type: 'crop', maxSize: 500 * 1024 }</code>.</p>
+<p>Fitting a long video into <code>maxSize</code> can take a few encodes. Lowering <code>maxDuration</code> or <code>fps</code> makes it faster and keeps the quality higher.</p>
+<h2 id="metadata" class="tsd-anchor-link">Metadata<a href="#metadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>The pack name, author and emojis are stored as JSON in the WebP's EXIF data. When someone taps the sticker, WhatsApp shows the pack name in bold and the author below it:</p>
+<img src="https://raw.githubusercontent.com/AlenVelocity/wa-sticker-formatter/master/.github/assets/metadata.jpeg" alt="Sticker details in WhatsApp showing the pack name and author" width="256" />
+<h3 id="reading-metadata" class="tsd-anchor-link">Reading metadata<a href="#reading-metadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="ts"><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">extractMetadata</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;wa-sticker-formatter&#39;</span><br/><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">metadata</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-6">extractMetadata</span><span class="hl-1">(</span><span class="hl-2">webpBuffer</span><span class="hl-1">)</span><br/><span class="hl-7">// { &#39;sticker-pack-id&#39;: &#39;...&#39;, &#39;sticker-pack-name&#39;: &#39;My Pack&#39;, &#39;sticker-pack-publisher&#39;: &#39;Me&#39;, emojis: [&#39;🎉&#39;] }</span>
+</code><button type="button">Copy</button></pre>
+
+<p>It returns <code>{}</code> for a WebP without metadata, and also reads stickers made by other apps (<a href="http://Sticker.ly">Sticker.ly</a>, Sticker Maker), including any extra keys they add.</p>
+<h3 id="only-setting-metadata" class="tsd-anchor-link">Only setting metadata<a href="#only-setting-metadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>If you already have a WebP and only want to change its pack name and author, <code>Exif</code> writes the metadata without converting the image:</p>
+<pre><code class="ts"><span class="hl-0">import</span><span class="hl-1"> { </span><span class="hl-2">Exif</span><span class="hl-1"> } </span><span class="hl-0">from</span><span class="hl-1"> </span><span class="hl-3">&#39;wa-sticker-formatter&#39;</span><br/><br/><span class="hl-4">const</span><span class="hl-1"> </span><span class="hl-5">tagged</span><span class="hl-1"> = </span><span class="hl-0">await</span><span class="hl-1"> </span><span class="hl-4">new</span><span class="hl-1"> </span><span class="hl-6">Exif</span><span class="hl-1">({ </span><span class="hl-2">pack:</span><span class="hl-1"> </span><span class="hl-3">&#39;My Pack&#39;</span><span class="hl-1">, </span><span class="hl-2">author:</span><span class="hl-1"> </span><span class="hl-3">&#39;Me&#39;</span><span class="hl-1"> }).</span><span class="hl-6">add</span><span class="hl-1">(</span><span class="hl-2">webpBuffer</span><span class="hl-1">)</span>
+</code><button type="button">Copy</button></pre>
+
+<h2 id="ffmpeg" class="tsd-anchor-link">ffmpeg<a href="#ffmpeg" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Videos are converted with ffmpeg. wa-sticker-formatter looks for it in this order:</p>
+<ol>
+<li>a path set with <code>setFfmpegPath('/path/to/ffmpeg')</code></li>
+<li>the <code>FFMPEG_PATH</code> environment variable</li>
+<li>the <a href="https://www.npmjs.com/package/ffmpeg-static"><code>ffmpeg-static</code></a> package, if installed</li>
+<li><code>ffmpeg</code> on your <code>PATH</code></li>
+</ol>
+<p>ffmpeg needs to be built with libwebp, and with libopus for <a href="#stickers-with-sound">stickers with sound</a>. The usual packages and <code>ffmpeg-static</code> have both. Transparent VP9 WebM files, such as Telegram video stickers, keep their transparency when ffmpeg also has libvpx.</p>
+<h2 id="troubleshooting" class="tsd-anchor-link">Troubleshooting<a href="#troubleshooting" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p><strong><code>Could not load the &quot;sharp&quot; module</code> / <code>Something went wrong installing the &quot;sharp&quot; module</code></strong></p>
+<p>Reinstall on the machine you run on: delete <code>node_modules</code> (and <code>package-lock.json</code> if it was created on another OS) and run <code>npm install</code> again. Copying <code>node_modules</code> between machines (from Windows to a Linux server, or from a Mac into a Docker image) gives you the wrong sharp binary. sharp's binaries are optional dependencies, so don't install with <code>--omit=optional</code> or <code>--no-optional</code>. sharp's <a href="https://sharp.pixelplumbing.com/install">install guide</a> covers cross-platform installs.</p>
+<p><strong>Termux (Android) and other platforms without a sharp binary</strong></p>
+<p>Install sharp's WebAssembly build alongside it:</p>
+<pre><code class="sh"><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">install</span><span class="hl-1"> </span><span class="hl-3">sharp</span><span class="hl-1"> </span><span class="hl-3">@img/sharp-wasm32</span>
+</code><button type="button">Copy</button></pre>
+
+<p>It is slower than the native build but works on any platform where Node.js runs.</p>
+<p><strong><code>illegal hardware instruction</code> or <code>Illegal instruction (core dumped)</code> on import</strong></p>
+<p>sharp's prebuilt Linux x64 binary needs a CPU with SSE4.2 (most CPUs made since about 2010; some VPS and emulated CPUs don't report it). Use the WebAssembly build above.</p>
+<p><strong>Two versions of sharp installed</strong></p>
+<p>wa-sticker-formatter accepts sharp 0.34 and 0.35, so npm shares the copy Baileys or your own project already uses. Check with <code>npm ls sharp</code>. If an old sharp is still nested under <code>wa-sticker-formatter</code>, update both packages.</p>
+<p><strong><code>ffmpeg was not found</code></strong></p>
+<p>See <a href="#ffmpeg">ffmpeg</a>. Only video input needs it.</p>
+<p><strong>Animated sticker is sent but doesn't play</strong></p>
+<p>Use <code>toMessage()</code> with Baileys so <code>isAnimated</code> is set, and keep the default <code>maxSize</code> (or lower it).</p>
+<p><strong>Telegram <code>.tgs</code> stickers</strong></p>
+<p>These are Lottie vector animations and aren't supported. Render them to GIF or WebM first, for example with <a href="https://github.com/ed-asriyan/lottie-converter">lottie-converter</a>. Telegram's WebM video stickers and WebP stickers work directly.</p>
+<p><strong>React Native, Expo or the browser</strong></p>
+<p>Not supported. sharp and ffmpeg only run in Node.js, so do the conversion on a server.</p>
+<h2 id="upgrading-from-v4" class="tsd-anchor-link">Upgrading from v4<a href="#upgrading-from-v4" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ul>
+<li>Node.js 20.9+ and sharp 0.34+ are required.</li>
+<li>The package ships ESM and CommonJS builds. <code>import</code> and <code>require</code> both work as before.</li>
+<li><code>fluent-ffmpeg</code> (deprecated), <code>axios</code>, <code>file-type</code>, <code>fs-extra</code> and <code>image-size</code> are no longer dependencies.</li>
+<li><code>type: 'default'</code> now scales images larger than 512x512 down instead of leaving them full size.</li>
+<li>Stickers are kept under <code>maxSize</code> (1 MB by default). Pass <code>maxSize: 0</code> for the old behaviour.</li>
+<li>Animated stickers start at quality 80 instead of 100 unless you set <code>quality</code>.</li>
+<li><code>StickerTypes</code> is a plain object instead of a TypeScript enum. <code>StickerTypes.FULL</code> and <code>type: StickerTypes</code> work the same way.</li>
+<li><code>toMessage()</code> also returns <code>isAnimated</code>, <code>width</code> and <code>height</code>.</li>
+<li><code>Exif.add()</code> takes a Buffer, Uint8Array or file path, no longer a node-webpmux <code>Image</code>.</li>
+</ul>
+<p>The full list is in the <a href="media/CHANGELOG.md">changelog</a>.</p>
+<h2 id="development" class="tsd-anchor-link">Development<a href="#development" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<pre><code class="sh"><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">install</span><br/><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">build</span><br/><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">test</span><span class="hl-1">            </span><span class="hl-7"># video tests are skipped if ffmpeg isn&#39;t installed</span><br/><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">check</span><span class="hl-1">       </span><span class="hl-7"># lint, format check, typecheck, build and test</span><br/><span class="hl-6">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">example</span><span class="hl-1"> </span><span class="hl-4">--</span><span class="hl-1"> </span><span class="hl-3">./some.gif</span><span class="hl-1">   </span><span class="hl-7"># writes one sticker of each type to examples/output/</span>
+</code><button type="button">Copy</button></pre>
+
+<p><a href="https://alenvelocity.github.io/wa-sticker-formatter/">API documentation</a></p>
+<h2 id="license" class="tsd-anchor-link">License<a href="#license" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p><a href="media/LICENSE">MIT</a></p>
+</div></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details"><a href="#wa-sticker-formatter"><span>wa-<wbr/>sticker-<wbr/>formatter</span></a>
+<ul>
+<li><a href="#install"><span>Install</span></a></li>
+<li><a href="#usage"><span>Usage</span></a></li>
+<li>
+<ul>
+<li><a href="#with-baileys"><span>With <wbr/>Baileys</span></a></li>
+<li><a href="#stickers-with-sound"><span>Stickers with sound</span></a></li>
+<li><a href="#input"><span>Input</span></a></li>
+<li><a href="#options"><span>Options</span></a></li>
+<li><a href="#output"><span>Output</span></a></li></ul></li>
+<li><a href="#sticker-types"><span>Sticker types</span></a></li>
+<li><a href="#size-limits"><span>Size limits</span></a></li>
+<li><a href="#metadata"><span>Metadata</span></a></li>
+<li>
+<ul>
+<li><a href="#reading-metadata"><span>Reading metadata</span></a></li>
+<li><a href="#only-setting-metadata"><span>Only setting metadata</span></a></li></ul></li>
+<li><a href="#ffmpeg"><span>ffmpeg</span></a></li>
+<li><a href="#troubleshooting"><span>Troubleshooting</span></a></li>
+<li><a href="#upgrading-from-v4"><span>Upgrading from v4</span></a></li>
+<li><a href="#development"><span>Development</span></a></li>
+<li><a href="#license"><span>License</span></a></li></ul></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="modules.html">wa-sticker-formatter - v5.1.0</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>
